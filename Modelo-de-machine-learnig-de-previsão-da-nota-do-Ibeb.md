@@ -1,0 +1,2 @@
+Welcome to the Aprendizagem_de_maquina_supervisionado_POS_DATASCIENCE_SENAC wiki!
+fvçdfvdçflvmdçlvmçdlfmv
